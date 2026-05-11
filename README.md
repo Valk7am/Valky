@@ -1,5 +1,9 @@
 # Telegram Media Downloader Bot
 
+<img width="1983" height="793" alt="fd707dd6-ff66-40a1-a55c-60a15db30f6a" src="https://github.com/user-attachments/assets/5805a3ed-e341-4c64-8b00-3c86d0aed763" />
+
+
+
 Production-ready async Telegram bot that downloads media and sends it back directly in Telegram.
 
 ## Features

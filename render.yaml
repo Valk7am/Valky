@@ -1,0 +1,16 @@
+services:
+  - type: worker
+    name: telegram-ytdlp-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: DOWNLOAD_DIR
+        value: downloads
+      - key: LOG_DIR
+        value: logs
+      - key: MAX_FILE_SIZE_MB
+        value: "49"
